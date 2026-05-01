@@ -1,5 +1,15 @@
 # cDDPM + Mahalanobis Distance for MRI Artifact Detection
 
+## Project Information
+
+- **Name**: Vanshika
+- **Roll Number**: 2210990944
+- **Project Title**: Anomaly Detection
+- **Team Details**: Individual
+- **Current Status**: Research paper in submission progress
+
+---
+
 Implementation of the paper: **"Mahalanobis Distance for Unsupervised Brain MRI Anomaly Detection"** adapted for detecting image quality artifacts in brain MRI scans.
 
 ## Overview
