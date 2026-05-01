@@ -1,0 +1,9 @@
+It uses a ResNet/WideResNet backbone pretrained on ImageNet to produce patch features (via layer3). This is the PatchCore concept: use pretrained features + memory bank — no anomaly training required.
+
+IncrementalPCA reduces dimensionality to keep memory manageable. You can set N_PCA_COMPONENTS to e.g. 256, 128, or 64. Lower dims → faster NN but may lose info.
+
+CORESET_SAMPLE_RATIO down-samples the full set of patch features (very important when you have 10k images → many patches). PatchCore uses greedy coreset selection, but random sampling is a fast approximation. If you want the exact PatchCore coreset, we can port that logic too.
+
+NearestNeighbors is used for NN lookups; if your memory bank grows > ~200k vectors, switch to Faiss for speed / memory. (I can paste faiss setup if you want.)
+
+The anomaly heatmap is simply the per-patch NN distance upsampled to the image resolution. Image score uses the max distance (PatchCore style). You can try mean, percentile, etc.

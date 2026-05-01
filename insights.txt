@@ -1,0 +1,14 @@
+Insights:
+
+• The normal images should be of possible orientations and lighting conditions that the model may encounter in real-world scenarios. This includes variations in angles, distances, and environmental factors to ensure robustness and accuracy in detection.
+
+• The normal images should have tumorous and healthy images both
+
+• No augmentation should be done on the normal images that can possibly make normal images as a type of artifact images
+
+• When testing should be tested with all types of artifact images along with normal images to check the robustness of the model in real-world scenarios
+
+• Augmentation should be done but in manner that it doesn't make normal images as artifact images
+
+• Reconstruction based methods should not try to reconstruct artifact images as normal images as it may lead to false negatives
+
